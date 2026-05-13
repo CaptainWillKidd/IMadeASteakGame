@@ -105,7 +105,7 @@ public class SteakGame {
                 if (Math.random() < 0.5) {
                     player.changeHealth(-100);
                     System.out.println("The chef knows the secret of the perfect steak, but you don't know it.");
-                    System.out.println("He knows that you are not ready for the perfect steak, so he gives you a disappointing meal and you died of food poisoning.");
+                    System.out.println("He knows that you are not ready for the perfect steak, so he gives you a poisoned meal and you died of food poisoning.");
                 } else {
                     player.addScore(20);
                     player.addItem("Rare Steak");

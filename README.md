@@ -39,7 +39,7 @@ The purpose of this project is to demonstrate my understanding of Java fundament
    ```
 3. Run the game:
    ```bash
-   java TextAdventureGame
+   java SteakGame
    ```
 
 > Make sure the Java JDK is installed and `javac` / `java` are available in your system `PATH`.
@@ -56,7 +56,7 @@ The purpose of this project is to demonstrate my understanding of Java fundament
 
 ## Demo Video
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/QD2QYxm99h8)
 
 ## Future Work
 
